@@ -1,0 +1,41 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Para Nikusha ♡ 2027</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff4e4;text-align:center;background:#100e28;font-family:Georgia,serif}canvas,.sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}.sky{background:radial-gradient(ellipse at 50% 90%,#f3a195 0,#9e527a 17%,#412654 42%,#151430 73%,#080c23)}main{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:64px 16px 15vh;text-shadow:0 2px 16px #170d2d}button,summary{cursor:pointer}button{position:absolute;top:18px;right:18px;background:#16163088;border:1px solid #ffffff45;color:white;border-radius:30px;padding:9px 15px;font:12px Arial}small{font:12px Arial;letter-spacing:6px;color:#ffddb2}h1{font-weight:400;font-size:clamp(26px,4vw,48px);margin:20px 0 12px;line-height:1.2}i{display:block;font-size:clamp(57px,14vw,119px);letter-spacing:-.05em;color:#ffd1c5;text-shadow:0 0 36px #ff8b9c70}p{font-size:clamp(17px,3.9vw,22px);line-height:1.5;margin:0 auto;max-width:23em;text-wrap:balance}summary{list-style:none;margin:28px auto 0;width:fit-content;color:#ffebd7;font:14px Arial;letter-spacing:.6px;padding:6px}summary::-webkit-details-marker{display:none}svg{display:block;margin:0 auto 12px;filter:drop-shadow(0 6px 12px #400e3877);animation:float 3s infinite ease-in-out}article{width:min(92vw,460px);background:linear-gradient(140deg,#fff9ed,#ffe3dc);color:#50233e;text-shadow:none;margin:20px auto 0;padding:24px clamp(20px,5vw,38px);border-radius:6px;box-shadow:0 18px 50px #1e092f77;outline:1px solid #bf846d66;outline-offset:-8px;animation:show .65s ease-out}article p{font-size:18px;margin:14px auto}em{font-size:26px;color:#9a3751}details[open] summary svg,details[open] .open,details:not([open]) .close{display:none}details[open] summary{margin-top:14px}body.en .pt,body:not(.en) .enText{display:none} @keyframes float{50%{transform:translateY(-6px) rotate(-3deg)}}@keyframes show{from{opacity:0;transform:translateY(20px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<div class="sky"></div><canvas aria-hidden="true"></canvas>
+<main><button onclick="translateCard()">English</button>
+<small>✦ 2027 ✦</small>
+<h1><span class="pt">Feliz Ano Novo, minha</span><span class="enText">Happy New Year, my</span><i>Nikusha</i></h1>
+<p class="pt">À garota dos olhos mais lindos do mundo.<br>Você é meu sonho.</p>
+<p class="enText">To the girl with the most beautiful eyes in the world.<br>You’re my dream.</p>
+<details><summary>
+<svg width="92" height="64" viewBox="0 0 92 64"><rect x="2" y="3" width="88" height="58" rx="5" fill="#ecc2aa"/><path fill="#ffecda" d="M2 59L46 25L90 59Q90 62 86 62H6Q2 62 2 59"/><path d="M2 5L46 40L90 5Q89 2 86 2H6Q2 2 2 5" fill="#fff7e8" stroke="#deb69b"/><circle cx="46" cy="35" r="12" fill="#aa364e" stroke="#df8c77" stroke-width="2"/><path fill="#ffdab6" d="M46 41C30 30 44 26 46 33C48 26 62 30 46 41"/></svg>
+<span class="open"><span class="pt">Abra sua cartinha</span><span class="enText">Open your letter</span></span><span class="close"><span class="pt">Fechar a carta</span><span class="enText">Close the letter</span> ♡</span></summary>
+<article><em>Nika,</em>
+<div class="pt"><p>Quando der meia-noite aí, eu ainda vou estar em 2026, morrendo de vontade de te dar o primeiro abraço de 2027.</p><p>Eu entrei no Tandem pra aprender outro idioma e acabei descobrindo a minha palavra favorita em qualquer língua. Nikusha. ♡</p><p>Hoje, se eu pudesse escolher entre ver os fogos e ver o brilho deles nos seus olhos, acho que você sabe pra onde eu ia olhar.</p><p>Meu pedido pra 2027 é que, na próxima virada, eu possa contar de dez até um segurando a sua mão.</p><em>Um beijo do seu Felipe ♥</em></div>
+<div class="enText"><p>When it strikes midnight where you are, I’ll still be in 2026, wishing I could give you your first hug of 2027.</p><p>I joined Tandem to learn another language and ended up finding my favorite word in any language. Nikusha. ♡</p><p>Tonight, if I could choose between watching the fireworks and watching them light up your eyes, I think you know where I’d be looking.</p><p>My wish for 2027 is to count down from ten to one next New Year’s Eve with your hand in mine.</p><em>Sending you a kiss, forever yours,<br>Felipe ♥</em></div></article></details></main>
+<script>
+const $=s=>document.querySelector(s),c=$('canvas'),g=c.getContext('2d'),r=Math.random,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function translateCard(){let en=document.body.classList.toggle('en');$('button').textContent=en?'Português':'English';document.documentElement.lang=en?'en':'pt-BR'}
+let w,h,stars=[],lights=[],sparks=[],last=-2000;
+function size(){w=innerWidth;h=innerHeight;let d=Math.min(devicePixelRatio,2);c.width=w*d;c.height=h*d;g.scale(d,d);stars=Array.from({length:230},()=>[r()*w,r()*h*.87,r()*1.4]);lights=Array.from({length:500},()=>[r(),r(),r()])}
+size();onresize=size;
+function burst(x,y,heart=false){
+let color=['#ffacbd','#ffe4a5','#e6c3ff','#fff2ca'][Math.floor(r()*4)],R=Math.min(w*.22,h*.17);
+for(let i=0;i<120;i++){let a=i*Math.PI/60,s=Math.sin(a),k=Math.cos(a),b=R*(.35+r()*.75);sparks.push([x,y,heart?R*s**3:b*s,heart?-R*(13*k-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))/16:b*k,performance.now(),color])}}
+function frame(t){
+g.clearRect(0,0,w,h);g.fillStyle='#ffefd5';
+for(let [x,y,z] of stars){g.globalAlpha=.6+.38*Math.sin(t*.002+x);g.fillRect(x,y,z,z);if(z>1.33){g.fillRect(x-2,y,6,.7);g.fillRect(x,y-2,.7,6)}}
+g.globalAlpha=1;let X=w*.5,Y=h*.86;
+g.fillStyle='#20182f';g.beginPath();g.moveTo(0,Y);for(let x=0;x<=w+4;x+=4)g.lineTo(x,Y-6-Math.abs(x-X)*.085*(1+.25*Math.sin(x*.034))-ripple(x));g.lineTo(w,Y);g.fill();
+let grad=g.createLinearGradient(0,Y,0,h);grad.addColorStop(0,'#ae6683');grad.addColorStop(1,'#201633');g.fillStyle=grad;g.fillRect(0,Y,w,h-Y);
+for(let [a,b,z] of lights){g.globalAlpha=z*.65;g.fillStyle=a<.5?'#ffcb9f':'#461f51';g.fillRect(X+(b-.5)*w*(a<.5?.14+z*.38:1)+5*Math.sin(t*.002+b*90),Y+z*(h-Y),a*29+3,1.2)}
+if(t-last>1450){last=t;burst(w*(r()<.5?.16:.84),h*(.11+r()*.22))}
+sparks=sparks.filter(p=>t-p[4]<1900);
+for(let [x,y,u,v,start,col] of sparks){let l=Math.max(0,(t-start)/1900),f=1-(1-l)**4;g.globalAlpha=(1-l)*.92;g.strokeStyle=col;g.lineWidth=1.65;g.beginPath();g.moveTo(x+u*f,y+v*f+l*l*50);g.lineTo(x+u*f*.94,y+v*f*.94+l*l*45);g.stroke()}
+g.globalAlpha=1;if(!reduce)requestAnimationFrame(frame)}
+function ripple(x){return 3*Math.sin(x*.1)+2*Math.sin(x*.31)}
+$('details').ontoggle=()=>{if($('details').open){burst(w/2,h*.16,true);$('article').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})}else scrollTo(0,0)};
+document.addEventListener('pointerdown',e=>{if(!reduce&&!e.target.closest('button,summary'))burst(e.clientX,e.clientY,true)});
+frame(performance.now())
+</script></html>
